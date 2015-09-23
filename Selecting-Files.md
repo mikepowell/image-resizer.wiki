@@ -1,5 +1,3 @@
-## User's Guide: Selecting files
-
 There are many, many ways to select files inside of Windows Explorer. Here are a few ways that will be useful in terms of resizing pictures.
 
 ### Mouse only
